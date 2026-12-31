@@ -1,5 +1,7 @@
 # Tablilla de los 222 Me — Teogonía FAIR de B₄
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25846146.svg)](https://doi.org/10.5281/zenodo.25846146)
+
 * **Autor:** Aimar Rollán-González
 * **ORCID:** https://orcid.org/0009-0005-2969-1006
 * **GitHub:** https://github.com/Aimarus22
