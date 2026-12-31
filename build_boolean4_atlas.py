@@ -4,7 +4,7 @@ build_boolean4_atlas.py — Horno portátil para la Tablilla de los 222 Me (B4).
 
 Cuatro puertas (A, B, C, D) abren dieciséis estados posibles. Cada sello del
 Abzu booleano graba una cuña encendida (1) o en sombra (0) en esas dieciséis
-casillas: una impronta 16 bits, un sino entre 65.536 posibles destinos.
+casillas: una impronta de 16 bits, un sino entre 65.536 posibles destinos.
 
 En román paladino: este script no importa librerías externas ni
 adivina nada. Recorre una por una las 65.536 funciones booleanas de 4
@@ -12,6 +12,12 @@ variables, mide sus propiedades lógicas, criptográficas y de circuito, las
 ordena en sus 402 Ĝiš-ḫur (NP) y 222 Me (NPN), exige que las cuentas de Nisaba
 cuadren contra los teoremas clásicos y cuece la Dub-nam-tar-ra (CSV) con un
 sello SHA-256 inmutable.
+
+Autor conceptual y haiku: Aimar Rollán-González
+Asistencia en código y comentarios: IA generativa (Gemini) bajo dirección humana (Human in the loop)
+Repo: https://github.com/Aimarus22/Eridu222
+Licencia: CC BY-NC-ND 4.0 (ver LICENSE.md)
+Aviso: Obra de arte conceptual ofrecida "tal cual" (as-is), sin garantías técnicas.
 """
 
 # Herramientas desnudas del dub-sar (biblioteca estándar de Python, cero extras):
