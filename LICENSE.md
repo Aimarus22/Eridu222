@@ -1,42 +1,31 @@
-# Licencias — Eridu222 (Tablilla de los 222 *Me*)
+# Licencia — Tablilla de los 222 Me (`Eridu222`)
 
-Este repositorio es una obra híbrida (código, datos y arte transmedia) y se distribuye bajo un esquema multilicencia según la naturaleza de cada archivo:
+**Copyright (c) 2026 Aimar Rollán-González**
 
-| Componente | Archivos | Licencia |
-| :--- | :--- | :--- |
-| **Código fuente** | `build_boolean4_atlas.py`, `dubsar.py` | [MIT License](#mit-license-código-fuente) |
-| **Conjunto de datos** | `boolean4_atlas.csv` | [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/deed.es) |
-| **Documentación** | `README.md` (excepto el haiku final) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) |
-| **Obra poética** | Haiku final (*Colofón en barro*) | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es) |
+La totalidad de este repositorio —incluyendo los scripts en Python (`build_boolean4_atlas.py` y `dubsar.py`), la matriz curada (`boolean4_atlas.csv`), la cosmogonía del Abzu, el haiku final (*«Barro binario / y dioses ordenados; / canto de otoño.»*) y el archivo `README.md`— constituye una obra unitaria e indivisible de arte conceptual y *Code Poetry*. No se distribuye como software utilitario.
+
+Toda la obra se publica bajo licencia **Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (`CC BY-NC-ND 4.0`)**.
 
 ---
 
-## MIT License (Código fuente)
+## Términos de la licencia (`CC BY-NC-ND 4.0`)
 
-Copyright (c) 2026 Aimar Rollán-González
+**Usted es libre de:**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+* **Compartir** — copiar y redistribuir el material en cualquier medio o formato.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+**Bajo los siguientes términos:**
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+* **Atribución** — Debe dar crédito de manera adecuada (Aimar Rollán-González), brindar un enlace a la licencia e indicar si se han realizado cambios.
+* **NoComercial** — No puede hacer uso del material con propósitos comerciales.
+* **SinDerivadas** — Si remezcla, transforma o crea a partir del material, no podrá difundir el material modificado.
+
+Texto legal completo: <https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es>
 
 ---
 
-## Creative Commons (Datos, documentación y haiku)
+## Exención de garantías y limitación de responsabilidad
 
-* **Datos (`boolean4_atlas.csv`) — CC0 1.0 Universal:** Dedicado al dominio público. Puedes copiar, modificar y distribuir los datos sin pedir permiso ni atribución obligatoria. Texto legal: https://creativecommons.org/publicdomain/zero/1.0/legalcode
-* **Documentación (`README.md`) — CC BY 4.0 International:** Se permite compartir y adaptar el texto citando al autor original (Aimar Rollán-González). Texto legal: https://creativecommons.org/licenses/by/4.0/legalcode
-* **Haiku (*Cálamo electrónico Bifourcado*) — CC BY-NC-ND 4.0 International:** Se permite compartir con atribución, sin fines comerciales y sin obras derivadas. Texto legal: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+De conformidad con la Sección 5 de la licencia Creative Commons 4.0, esta obra se ofrece exclusivamente como pieza de arte conceptual y literatura electrónica, **«tal cual» (*as-is*) y «según disponibilidad»**, sin garantía de ningún tipo —ni expresa ni implícita— respecto a su funcionamiento, exactitud o idoneidad para un propósito concreto.
+
+El autor no asume responsabilidad alguna por daños directos, indirectos, incidentales o derivados del uso de este material. Cualquier ejecución de los scripts o uso técnico de los archivos contenidos en este repositorio corre bajo la exclusiva cuenta y riesgo de quien lo ejecute.
