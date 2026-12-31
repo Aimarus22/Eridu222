@@ -11,6 +11,12 @@ de cualquiera de las 65.536 formas del Abzu booleano:
   - Un colofón poético 100 % determinista forjado desde sus propios bits.
 
 Cero dependencias externas. Ajustado a 48 columnas para Termux.
+
+Autor conceptual y haiku: Aimar Rollán-González
+Asistencia en código y comentarios: IA generativa (Gemini) bajo dirección humana (Human in the loop)
+Repo: https://github.com/Aimarus22/Eridu222
+Licencia: CC BY-NC-ND 4.0 (ver LICENSE.md)
+Aviso: Obra de arte conceptual ofrecida "tal cual" (as-is), sin garantías técnicas.
 """
 
 import argparse
